@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Vishnu Vardhan</h1>
+        <p>Full Stack Web Developer</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Full Stack Web Development Intern passionate about
+            HTML, CSS, JavaScript, PHP, and MySQL.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="cards">
+            <div class="card">HTML5</div>
+            <div class="card">CSS3</div>
+            <div class="card">JavaScript</div>
+            <div class="card">PHP</div>
+            <div class="card">MySQL</div>
+            <div class="card">Git & GitHub</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>Responsive personal portfolio website.</p>
+        </div>
+
+        <div class="project">
+            <h3>Student Management System</h3>
+            <p>CRUD application using PHP & MySQL.</p>
+        </div>
+
+        <div class="project">
+            <h3>Login System</h3>
+            <p>User authentication with PHP.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+            <textarea id="message" placeholder="Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+
+        <p id="result"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Vishnu Vardhan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
